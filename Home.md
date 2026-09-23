@@ -1,1 +1,1 @@
-**Welcome to the OCI learning** wiki!
+**Welcome To The OCI Learning** wiki!
